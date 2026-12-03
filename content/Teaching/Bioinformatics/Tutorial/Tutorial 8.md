@@ -1,6 +1,6 @@
 ---
-title: "Tutorial 8:  26-11-2024"
-draft: true
+title: "Tutorial 8:  3-12-2026"
+draft: false
 tags:
   - teaching
 ---
