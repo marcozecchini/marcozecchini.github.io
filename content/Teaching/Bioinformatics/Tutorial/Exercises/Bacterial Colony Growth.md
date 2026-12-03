@@ -36,7 +36,7 @@ $p_n = 2 \cdot p_{n-1} - p_{n-2}$
 **Output**
 
 ```
-21
+13
 ```
 
 ### Explanation
